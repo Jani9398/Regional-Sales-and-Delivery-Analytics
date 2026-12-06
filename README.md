@@ -14,3 +14,7 @@ A Power BI project analyzing 2023–2025 (YTD) sales performance, customer behav
 * Data cleaning and transformation (Power Query)
 * DAX calculations and KPI development
 * Interactive dashboard design and business data analysis
+
+## Dashboard Preview
+
+![Executive Sales Overview](Executive-Sales-Overview.png)
